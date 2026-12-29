@@ -11,16 +11,16 @@
     "degisim_tarihi": "2026-06-09"
   },
   "skrs": {
-    "hash": "bd0962b04d7c99e8",
-    "kaynak_url": "https://titck.gov.tr/storage/Archive/2026/dynamicModulesAttachment/AKLST0215.12.2026skrserecetilacvedigerfarmasotikurunlerEkliste_a948dfda-0ec5-48f0-bc54-1dbded4a3bec.xlsx",
-    "kontrol_tarihi": "2026-12-16",
-    "kayit_sayisi": 251,
-    "degisim_tarihi": "2026-12-09"
+    "hash": "8541560255a72bfe",
+    "kaynak_url": "https://titck.gov.tr/storage/Archive/2026/dynamicModulesAttachment/AKLST0229.12.2026skrserecetilacvedigerfarmasotikurunler_7d645ce0-1681-4a01-bd44-002e979fb2c3.xlsx",
+    "kontrol_tarihi": "2026-12-29",
+    "kayit_sayisi": 252,
+    "degisim_tarihi": "2026-12-29"
   },
   "sut": {
     "degisiklik_tarihi": "2026-12-12",
     "baslik": "12/12/2026 SUT Değişiklik Tebliği",
-    "kontrol_tarihi": "2026-12-16",
+    "kontrol_tarihi": "2026-12-29",
     "kaynak_url": "https://www.sgk.gov.tr/Duyuru"
   }
 }
